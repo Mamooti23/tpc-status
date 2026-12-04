@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "title": "",
-  "message": "",
+  "title": "App Locked",
+  "message": "برای دریافت رمز بیاید پیشم",
   "image": "",
-  "password": ""
+  "password": "sasan"
 }
 
